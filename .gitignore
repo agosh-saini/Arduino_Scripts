@@ -1,0 +1,19 @@
+# Arduino
+*.elf
+*.hex
+*.bin
+*.lock
+build/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Visual Studio Code
+.vscode/
+
+# Other
+*.tmp
+*.bak
